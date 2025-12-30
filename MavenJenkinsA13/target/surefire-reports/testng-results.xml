@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[This is case1]]>
+    </line>
+    <line>
+      <![CDATA[This is case11]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-12-29T14:01:17 IST" name="Suite" finished-at="2025-12-29T14:01:17 IST" duration-ms="48">
+    <groups>
+    </groups>
+    <test started-at="2025-12-29T14:01:17 IST" name="Test" finished-at="2025-12-29T14:01:17 IST" duration-ms="48">
+      <class name="demo.SampleTest">
+        <test-method signature="case1()[pri:0, instance:demo.SampleTest@5876a9af]" started-at="2025-12-29T14:01:17 IST" name="case1" finished-at="2025-12-29T14:01:17 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[This is case1]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- case1 -->
+        <test-method signature="case11()[pri:0, instance:demo.SampleTest@5876a9af]" started-at="2025-12-29T14:01:17 IST" name="case11" finished-at="2025-12-29T14:01:17 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[This is case11]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- case11 -->
+      </class> <!-- demo.SampleTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

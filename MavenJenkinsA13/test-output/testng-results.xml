@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[This is case31]]>
+    </line>
+    <line>
+      <![CDATA[This is case21]]>
+    </line>
+    <line>
+      <![CDATA[This is case41]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-12-29T13:57:30 IST" name="Suite" finished-at="2025-12-29T13:57:30 IST" duration-ms="58">
+    <groups>
+    </groups>
+    <test started-at="2025-12-29T13:57:30 IST" name="Test" finished-at="2025-12-29T13:57:30 IST" duration-ms="58">
+      <class name="sample.Demo2Test">
+        <test-method signature="case21()[pri:0, instance:sample.Demo2Test@6a6cb05c]" started-at="2025-12-29T13:57:30 IST" name="case21" finished-at="2025-12-29T13:57:30 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[This is case21]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- case21 -->
+      </class> <!-- sample.Demo2Test -->
+      <class name="sample.Demo3Test">
+        <test-method signature="case3()[pri:0, instance:sample.Demo3Test@36ebc363]" started-at="2025-12-29T13:57:30 IST" name="case3" finished-at="2025-12-29T13:57:30 IST" duration-ms="11" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[This is case31]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- case3 -->
+      </class> <!-- sample.Demo3Test -->
+      <class name="sample.DemoTest">
+        <test-method signature="case4()[pri:0, instance:sample.DemoTest@40a4337a]" started-at="2025-12-29T13:57:30 IST" name="case4" finished-at="2025-12-29T13:57:30 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[This is case41]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- case4 -->
+      </class> <!-- sample.DemoTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
