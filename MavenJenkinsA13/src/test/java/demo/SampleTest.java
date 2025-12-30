@@ -10,7 +10,7 @@ public class SampleTest {
 	}
 	
 	@Test
-	public void case11() {
+	public void case13() {
 		Reporter.log("This is case11", true);
 	}
 }
